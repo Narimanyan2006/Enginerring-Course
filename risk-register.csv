@@ -1,0 +1,2 @@
+Risk Description,Control Type (CIS), Has the test failed,Risk Resolution Direction, Evidence of the output 
+SSH pasword authentication is enabled,CIS Ubuntu Linux Benchmark - SSH hatdening, TRUE,Reduce,evidence/system-audit.txtFirewall is inactive,CIS Ubuntu Linux Benchmark - Firewall configuration,TRUE,Reduce,evidence/system-audit.txt
