@@ -12,9 +12,9 @@ Risk can be go in a four way Reduce, Avoid, Transfer, Accept
 Risk register should be during each implementation of the project .
 
 
-Homework:
+Homework: +
 Play game and share the results
-https://first-line-web.vercel.app/
+https://first-line-web.vercel.app/ +
 
 
 Week 1 Session B
@@ -36,11 +36,11 @@ Special state of operation system preserve in volatile and non volatile type
 
 
 Homework:
-1. Finish Windows machine ( Not DC ) installation and config - Mandatory
-2. Finish Linux server setup and config - Mandatory
-3. Finish Windows Server Setup and config DC - Optional
-4. Create Github version of your homework result, each session takeaway - Mandatory
-5. Create 1 - 3 risk list based on the setup which you have done and put in your github repo - Mandatory
+1. Finish Windows machine ( Not DC ) installation and config - Mandatory +
+2. Finish Linux server setup and config - Mandatory +
+3. Finish Windows Server Setup and config DC - Optional +
+4. Create Github version of your homework result, each session takeaway - Mandatory +
+5. Create 1 - 3 risk list based on the setup which you have done and put in your github repo - Mandatory +
 
 
 
@@ -172,7 +172,7 @@ Summary of the lesson:
 7. AI powered systems hardening layers ( Idnetities [Users, Agents], Data, Infrastructure, LLM )
 
 
-Homework:
+Homework: +
 Red team (  Breaker team )
 Write script for powershell ( Windows Server, Workstation ) and bash ( Linux ) .
 Script just need to asses machine to see if control existing or not . If control existing it should print PASS , if not it should print FAIL
@@ -183,7 +183,7 @@ Script just need to asses machine to see if control existing or not . If control
 5. Cover CIS control 7.3 ( Windows Server )
 6. Cover CIS control 10.1 ( Windows Workstation )
 
-Blue team ( Hardening team )
+Blue team ( Hardening team ) +
 Cover controls via powershell or manual way ( windows server, windows workstation ) and bash or manual way ( Linux )
 1. Cover CIS control 4.4 ( Widnows Server and Lab-Server ) , 
 2. Cover CIS control 4.5 ( Windows workstation ),
