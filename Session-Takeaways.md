@@ -36,80 +36,52 @@
 
 ---
 
-## Week 2 – Session B
-Week 2 – Lesson Summary
+# Week 2 – Session B: Practical Work Summary
 
-Topics Covered
+## 1. Project Setup
 
-Technology Stack Implementation
+- Created a homework directory named `week2-session-b-homework`.
+- Created an `evidence` folder to store security check results.
+- Prepared the project files for submission.
 
-Developed and implemented the Week 1 – Session A findings within a technology stack.
+## 2. Linux Security Checks
 
-Explored how infrastructure concepts can be translated into practical technical implementations.
+- Checked the Ubuntu operating system and kernel information.
+- Ran `sudo ufw status verbose` to check the firewall status.
+- Checked SSH server configuration using `sshd -T`.
+- Reviewed password authentication and root login settings.
+- Checked system updates and security-related services.
 
-Vulnerability Assessment
+## 3. Risk Register Creation
 
-Learned the vulnerability assessment lifecycle, from discovery and identification to analysis and reporting.
+- Created a CSV file named `risk-register.csv`.
+- Added identified security findings, including firewall and SSH configuration.
+- Recorded the CIS control categories, test results, risk resolution directions, and evidence file references.
 
-Explored vulnerability research and validation techniques.
+## 4. SSH Key Generation and GitHub Setup
 
-Studied risk-based prioritization of security findings.
+- Generated an ED25519 SSH key pair using `ssh-keygen`.
+- Created a public key (`id_ed25519.pub`) and a private key (`id_ed25519`).
+- Added the public key to GitHub under SSH and GPG keys.
+- Tested the SSH connection to GitHub.
+- Configured SSH to use port 443 because port 22 was unavailable.
 
-Learned how to calculate vulnerability severity using CVSS metrics, including the components of the scoring system.
+## 5. Git Version Control
 
-SSH Key Management and Version Control
+- Connected the local homework project to a GitHub repository.
+- Used `git add` to stage the project files.
+- Used `git commit` to save the changes.
+- Used `git pull --rebase` to synchronize the local repository with GitHub.
+- Used `git push` to upload the project files to GitHub.
 
-Configured SSH key authentication.
+## 6. VirtualBox Security Configuration
 
-Integrated SSH authentication with Git-based version control.
+- Checked the virtual machine network configuration.
+- Used NAT networking mode.
+- Kept Shared Clipboard disabled.
+- Confirmed that no shared folders were configured.
 
-Practiced Git operations through the terminal:
+## Conclusion
 
-git pull
-
-git add
-
-git commit
-
-git push
-
-AI Systems and Cybersecurity Engineering
-
-Explored the advantages and disadvantages of AI systems from a cybersecurity engineering perspective.
-
-Studied AI routers and Shadow AI risks.
-
-Examined potential firewall points of failure.
-
-Discussed security controls and risk mitigation strategies for AI-enabled environments.
-
-Infrastructure Hardening
-
-Explored and implemented hardening techniques for Domain Controllers, Linux, and Windows environments.
-
-Studied hardening across different layers:
-
-Security frameworks and baselines.
-
-Operating system architecture (User Space and Kernel Space).
-
-Command-line tools and PowerShell cmdlets.
-
-Execution restrictions and application control.
-
-Red Team and Blue Team Exercises
-
-Participated in practical Red Team and Blue Team demonstrations.
-
-Explored attack and defense techniques.
-
-Studied attack execution, defensive monitoring, and security response processes.
-
-Security Controls Implementation
-
-Explored the architecture and implementation of security controls.
-
-Built a small lab environment to demonstrate security control validation and system hardening.
-
-Practiced verifying security configurations against defined requirements.
+Completed practical Linux security checks, created a risk register, generated and configured SSH authentication, and used Git commands to upload the homework project to GitHub. Also reviewed the virtual machine security settings to reduce unnecessary exposure.
 
